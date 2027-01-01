@@ -20,9 +20,9 @@ section{padding:96px 0;border-bottom:1px solid var(--line)}.section-head{display
 .connect{display:flex;gap:22px;flex-wrap:wrap;margin-top:28px}.connect a{font-size:.68rem;letter-spacing:.17em;text-transform:uppercase;border-bottom:1px solid var(--accent);padding-bottom:6px}footer{padding:32px 0;color:#817a73;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;display:flex;justify-content:space-between;gap:20px}.footer-brand{font:500 1.1rem var(--artist);letter-spacing:.18em;color:var(--ink)}
 @media(max-width:700px){.wrap{width:min(100% - 36px,1120px)}.nav{padding:20px 0;align-items:flex-start;gap:18px;flex-direction:column}.navlinks{gap:16px;flex-wrap:wrap;font-size:.62rem}.hero{min-height:540px}.hero-inner{padding:68px 0}.hero-wordmark{max-height:none;width:100%}.hero-note{display:none}section{padding:72px 0}.section-head{display:block}.section-head p{margin-top:18px}.music-panel,.about{grid-template-columns:1fr;gap:16px}.lyrics-grid{grid-template-columns:1fr}.about-art{min-height:300px}footer{flex-direction:column}}
 
-/* Homepage hero: bring the wordmark closer to the navigation */
-.hero{min-height:0!important;display:block!important}
-.hero-inner{padding:34px 0 58px!important}
+/* Homepage hero: remove section padding so the wordmark sits higher */
+section.hero{padding:0!important;min-height:0!important;display:block!important}
+.hero-inner{padding:24px 0 58px!important}
 .hero-wordmark{margin:16px auto 14px!important}
 </style>
 </head>
